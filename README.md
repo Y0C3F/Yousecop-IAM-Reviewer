@@ -1,5 +1,7 @@
 # Yousecop-IAM-Reviewer
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0ea5e9?style=flat-square)](https://y0c3f.github.io/Yousecop-IAM-Reviewer/)
+
 > **Access Review Copilot & IAM Governance Suite — Revue des accès (CSV/XLSX), Détection des comptes dormants (60/90/180j), Analyse Peer-Group (<5%), Scoring de risque, Détection du Rubber-Stamping, Mode Campagne par Manager, Mapping ISO 27001 (A.5.15, A.5.18) & SOX 404.**
 
 ![Yousecop-IAM-Reviewer Dashboard](docs/screenshots/dashboard.png)
